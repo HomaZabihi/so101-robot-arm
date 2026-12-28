@@ -1,8 +1,8 @@
 # SO-101 robot arm: kinematics and simulation
 
-MECH522 final project: It has the kinematic model of the SO-101 arm, the checks, and a MuJoCo simulation where the gripper follows a line and a circle.
+MECH522 final project: It has the kinematic model of the SO-101 arm, the checks, and a MuJoCo simulation where the gripper follows a heart shape.
 
-![Simulation](sim_B.png)
+![Simulation](heart.png)
 
 ## How to run
 
