@@ -2,7 +2,7 @@
 
 MECH522 final project: It has the kinematic model of the SO-101 arm, the checks, and a MuJoCo simulation where the gripper follows a line and a circle.
 
-![Simulation](figures/sim_B.png)
+![Simulation](sim_B.png)
 
 ## How to run
 
