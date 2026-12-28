@@ -25,9 +25,6 @@ python simulation.py
 | | Same motion without gravity compensation | `python simulation.py --no-gravity-comp` |
 | `check_model.py` | Compares the model with MuJoCo at 10,000 random poses | `python check_model.py` |
 | `kinematics.ipynb` | Symbolic derivation with SymPy | open in VS Code or Jupyter |
-| `survey/mcdm.py` | Decision matrix and weight tests | `python survey/mcdm.py` |
-| `make_figures.py`, `make_diagrams.py` | Figures of the report | `python make_figures.py` |
-| `record_video.py` | Records the video, needs ffmpeg | `python record_video.py` |
 
 `check_model.py` also compares the D-H table with Robotics Toolbox. This part needs `pip install roboticstoolbox-python`.
 
